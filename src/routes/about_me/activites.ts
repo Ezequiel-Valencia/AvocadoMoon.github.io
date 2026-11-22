@@ -6,10 +6,94 @@ type Activity = {
   image: string;
 };
 
-export const hobbies: { category: string; active: boolean; activity: Activity[] }[] = [
+export type HobbyCategory = {
+  category: string;
+  /** Material Symbols icon name used for the category tab */
+  icon: string;
+  activity: Activity[];
+};
+
+export const currentHobbies: HobbyCategory[] = [
   {
     category: 'Athletic',
-    active: true,
+    icon: 'fitness_center',
+    activity: [
+      {
+        name: 'Weight Lifting',
+        description:
+          "I enjoy weight lifting and pushing the limits of how much I can lift. It's very rewarding since I know my strength gained in the gym lets me do other physical activities with more confidence.",
+        image: dirPrefix + '/weight lift.jpg',
+      },
+    ],
+  },
+  {
+    category: 'Art',
+    icon: 'brush',
+    activity: [
+      {
+        name: 'Wood Carving',
+        description:
+          'I carve small animals out of wood by hand. Each piece starts as a plain block and slowly turns into a tiny creature, and I love how relaxing and patient the process is. There is something special about holding a little animal that you whittled into existence yourself.',
+        image: dirPrefix + '/fox.jpg',
+      },
+      {
+        name: 'Zine',
+        description:
+          'Attended clubs at UConn focused on making magazines and collages. I love making my own magazines, and I still make them when I can :)',
+        image: dirPrefix + '/zine.png',
+      },
+    ],
+  },
+  {
+    category: 'Academic/Engineering',
+    icon: 'school',
+    activity: [
+      {
+        name: 'Masters Program',
+        description:
+          "I'm currently working through my master's degree. Balancing classes with a full-time job keeps me busy, but I enjoy going deeper into the theory behind the work I do every day and coming out of each semester with new tools to apply.",
+        image: dirPrefix + '/graduate.svg',
+      },
+      // {
+      //   name: 'Engineering Projects',
+      //   description:
+      //     'I like building things that solve real problems, whether that means tinkering with hardware, wiring up electronics, or putting together software for my homelab. Each project is an excuse to learn something new and end up with something tangible at the end.',
+      //   image: dirPrefix + '/engineering.jpg',
+      // },
+      {
+        name: 'Software Projects',
+        description: 'During my free time I apply the software skills I have to either causes I care about, cool theories, or something that seems funny. ' +
+        'This helps keep my passion for this industry, learn new material, and create products that change the way people interact with their electronic ' +
+        'devices!',
+        image: dirPrefix + '/computer-software.png'
+      }
+    ],
+  },
+  {
+    category: 'Leisure',
+    icon: 'sports_esports',
+    activity: [
+      {
+        name: 'Video Games',
+        description:
+          'Video games are how I unwind. I enjoy everything from stardew valley to elden ring, and I especially appreciate games with great art direction and music. In addition to single player games, I play with friends to stay connected.',
+        image: dirPrefix + '/gamer.png',
+      },
+      {
+        name: 'Music Collection',
+        description:
+          'Recently I\'ve been listening to albums in their entirety, trying to get recommendations from friends, and purchase physical CD\'s. All in an effort to be more intentional in what I listen to.',
+        image: dirPrefix + '/radio-show.jpg',
+      },
+    ],
+  },
+];
+
+/** Hobbies on pause, which may pick back up whenever another hobby frees up time. */
+export const pastHobbies: HobbyCategory[] = [
+  {
+    category: 'Athletic',
+    icon: 'fitness_center',
     activity: [
       {
         name: 'Biking',
@@ -35,24 +119,12 @@ export const hobbies: { category: string; active: boolean; activity: Activity[] 
           'For 1.5 years I occasionally attended a Krav Maga self-defense class. The classes were always fun since the knowledge I learned made me feel more capable and diligent. I still enjoy sparring every once in a while, and hope to start attending lessons again in the future.',
         image: dirPrefix + '/krav_maga.jpg',
       },
-      {
-        name: 'Weight Lifting',
-        description:
-          "I enjoy weight lifting and pushing the limits of how much I can lift. It's very rewarding since I know my strength gained in the gym lets me do other physical activities with more confidence.",
-        image: dirPrefix + '/weight lift.jpg',
-      },
     ],
   },
   {
     category: 'Art',
-    active: false,
+    icon: 'brush',
     activity: [
-      {
-        name: 'Zine',
-        description:
-          'Attended clubs at UConn focused on making magazines and collages. I love making my own magazines, and I still make them when I can :)',
-        image: dirPrefix + '/Expressionless Cover.png',
-      },
       {
         name: 'Radio Show',
         description:
@@ -81,7 +153,7 @@ export const hobbies: { category: string; active: boolean; activity: Activity[] 
   },
   {
     category: 'Environment/Agriculture',
-    active: false,
+    icon: 'forest',
     activity: [
       {
         name: 'Wood Cutting',

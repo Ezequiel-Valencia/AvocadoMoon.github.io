@@ -10,16 +10,12 @@
   <article>
     <div id="description">
       <p id="description-text">
-        I'm a Cybersecurity graduate from UConn, class of 2023, currently working as a full stack
-        developer at UConn Health's Center for Cell Analysis and Modeling. I apply my knowledge to
-        different fields of computer science, such as bioinformatics, IT, full stack development,
+        I'm a Cybersecurity graduate from UConn, class of 2023, currently working as a software engineer
+        at Mitsubishi Power Aero. I apply my knowledge to different fields of computer science, such as data science, 
+        IT, full stack development, AI systems,
         and of course cybersecurity. Although computer science helps me feel a sense of Ikigai, work
         is not life, so I try to spend my free time exploring life to its fullest.
       </p>
-      <nav id="links" aria-label="More about me">
-        <a href="/work_experience">Work Experience</a>
-        <a href="#hobbies">Hobbies &#x2193;</a>
-      </nav>
     </div>
   </article>
 </div>
@@ -69,28 +65,5 @@
     color: white;
     line-height: 1.5;
     font-size: clamp(1.1rem, 2.5vw, 1.5rem);
-  }
-
-  #links {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1rem;
-    padding-bottom: 3rem;
-  }
-
-  #links a {
-    color: white;
-    font-size: large;
-    padding: 0.5em 1.2em;
-    border: 1px solid white;
-    border-radius: 999px;
-    text-decoration: none;
-    transition: background-color 0.2s ease;
-  }
-
-  #links a:hover,
-  #links a:focus-visible {
-    background-color: rgba(255, 255, 255, 0.2);
   }
 </style>

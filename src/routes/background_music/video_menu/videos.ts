@@ -411,6 +411,159 @@ export const favorites: Video[] = [
   },
 ]
 
+export const fav_singles: Video[] = [
+  {
+    video: 'https://youtu.be/8kgcsEzTm1U?si=JS20pJ7oVuNJFaGA',
+    title: 'Milkweed Butterfly',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/H0jvsRHn_xU?si=wQH_AZ21erhDyGgp',
+    title: 'Paranoia',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/IrEFKJnl1H8?si=rWzPojX7RNseQ8dC',
+    title: 'Tonight',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/FHsip5xOenQ?si=_UZcBHj-b_hD6KlP',
+    title: 'Heres Where the Story Ends',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/fk0IEC1gQiI?si=iTE5SxAnaLud_Mv-',
+    title: 'Speaking Sonar',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/Zz-DJr1Qs54?si=_CVEFYwyDL2qVHKB',
+    title: 'Ode to my Family',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/XwJVHs4kq8Q?si=Efg9jMwlMdgQXeF2',
+    title: 'Have You Heard',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/zWaVz9m3S_k?si=sEF4SajDmUUND_CC',
+    title: 'Breathe (Yeet)',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/U8F5G5wR1mk?si=p8-zPd3uYljCafOA',
+    title: 'TV Off',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/phLb_SoPBlA?si=cdleSWoiu486AbIm',
+    title: 'Not Like Us',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/fwGs72ihIeI?si=FWy-e3gbw-Ixn9bN',
+    title: 'Hot Wind Blows',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/6l-t1uoS-lw?si=wGYUM2_T8fRViGaD',
+    title: 'Slave to the Rhythm',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/i_hQvDt9Lyc?si=Lu5-bKxfSUv7VoQg',
+    title: 'Flower Called Nowhere',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/QHVp9xiUr9U?si=rpsCx_R7Az1nZMG9',
+    title: 'Carino',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/tqGDWqKM2WY?si=qVmH0FxggWUn0nbK',
+    title: 'Been It',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/DFTVKl_jYms?si=GRN6meb0H8gBu_Hh',
+    title: 'Morse Code',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/mk9DZCNpnc4?si=TTRDi_DfiQ1eZR0x',
+    title: 'Electric Fish',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/qhLDfsOBsC0?si=4N6_IQYEde1KBmHV',
+    title: 'Cross Eyed and Painless',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/vh1n6FrueYo?si=ykfw5Ma0QPJ8aUy4',
+    title: 'Windmill Isle Night (Acid Jazz)',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/6_PAHbqq-o4?si=TAGnzeTQkL3B8hhU',
+    title: 'Breathe',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/2W2Zlou4YH4?si=iXCmH_2COXcOS88b',
+    title: 'Sleeping In',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/8TQHK2xZ3-k?si=9BiQtLeqrQJtfGFo',
+    title: 'Yesterday',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/d7vTtnevlO4?si=ozdqFA-PpAMdMlz0',
+    title: 'Witchoo',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/xf4VhVAQd5o?si=8b6qA8TEAliHMVor',
+    title: 'Rocky',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/efZlVTcp0oM?si=Glu2eJnwj2aT3qze',
+    title: 'Tangerine',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/Fdxb5B_SUkA?si=l-jdFXfIdkaF9Kbj',
+    title: 'Paradise',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/0Zau_a8e8mY?si=0CAgzjKPvBDs_yyj',
+    title: 'Pleased to Meet You',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/s7ZsYe5Uwg0?si=WxmZfSHeb8z2FO9C',
+    title: 'Prison Song',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/L4M98z22pgI?si=5Pm2H4lE6-8uGcLY',
+    title: 'Cigaro',
+    tags: []
+  },
+  {
+    video: 'https://youtu.be/FpFabJ26MSc?si=Jub4XCoAFcrmjhrr',
+    title: 'Flashout Freestyle',
+    tags: []
+  }
+]
+
 // The first step of the video picker; each collection then groups its own videos by tag
 export interface Collection {
   name: string;
@@ -424,5 +577,6 @@ export interface Collection {
 export const collections: Collection[] = [
   { name: 'Background Music', videos: backgroundMusic, unit: 'VIDEO' },
   { name: 'Albums', videos: albums, unit: 'ALBUM' },
-  { name: 'Favorites', videos: favorites, unit: 'SONG', flat: true }
+  { name: 'Favorite Albums', videos: favorites, unit: 'ALBUM', flat: true },
+  { name: 'Favorite Songs', videos: fav_singles, unit: 'SONG', flat: true }
 ];

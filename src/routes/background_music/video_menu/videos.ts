@@ -365,6 +365,11 @@ export const albums: Video[] = [
     video: 'https://www.youtube.com/watch?v=mk9DZCNpnc4&list=PLI6kLIhBBwmRvuv4wr6tdsAq688x8w6qb&index=1',
     title: 'Me Chama De Gato Que Eu Sou Sua',
     tags: ['Funk', 'Psychedelic']
+  },
+  {
+    video: 'https://www.youtube.com/watch?v=tzGbONmhypI&list=PLz23nO6Hjlf8416j4-PyJXKLCBtX73Vz5',
+    title: 'Sonic Unleashed OST',
+    tags: ['Video Game OST']
   }
 ];
 

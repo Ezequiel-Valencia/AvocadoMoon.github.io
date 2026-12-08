@@ -40,9 +40,7 @@ export const backgroundMusic: Video[] = [
   assorted.seaCreatureMusic,
   assorted.summerJams,
   assorted.bestBeforeOctober10th,
-  assorted.form,
-  album.vholume,
-  album.superLiminal,
+  assorted.form
 ];
 
 export const albums: Video[] = [
@@ -96,6 +94,8 @@ export const albums: Video[] = [
   album.slipknot,
   album.meChamaDeGatoQueEuSouSua,
   album.sonicUnleashedOst,
+  album.vholume,
+  album.superLiminal
 ];
 
 export const favorites: Video[] = [

@@ -18,7 +18,7 @@
   } from './visualizer_menu/tab-audio';
   import { themes, loadTheme, saveTheme, themeName, type ThemeId } from './theme_menu/themes';
   import { loadSettings, saveSettings } from './settings';
-  import { collections } from './video_menu/videos';
+  import { collections } from './video_menu/collections';
   import {
     embed_youtube_video,
     destroy_youtube_video,
@@ -247,7 +247,7 @@
     <div class="video-frame">
       {#if videos.length === 0}
         <p class="empty">
-          Add YouTube links to <code>video_menu/videos.ts</code> to start listening.
+          Add YouTube links to <code>video_menu/collections.ts</code> to start listening.
         </p>
       {:else if embedSrc}
         <!-- A plain embed iframe; the YouTube API only attaches to it to track playback.

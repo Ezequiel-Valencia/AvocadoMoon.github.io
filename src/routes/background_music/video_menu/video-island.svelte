@@ -4,7 +4,7 @@
   import Island from '../island.svelte';
   import ThemedButton from '../themed-button.svelte';
   import type { ThemeId } from '../theme_menu/themes';
-  import { videoTags, type Video, type VideoTag } from './videos';
+  import { videoTags, type Video, type VideoTag } from './collections';
   import { getVideoCoverImage, getYoutubeVideoId } from '../../../common/youtube';
 
   interface Props {
@@ -25,7 +25,7 @@
 
   const collection = $derived(collections.find((c) => c.name === openCollection));
 
-  // Tags in the order videos.ts lists them, leaving out any the open collection doesn't
+  // Tags in the order collections.ts lists them, leaving out any the open collection doesn't
   // use; a video with several tags shows up in each of their groups
   const groups = $derived(
     collection

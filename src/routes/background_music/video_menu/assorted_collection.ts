@@ -133,3 +133,11 @@ export const form: Video = {
   artist: '',
   tags: ['Assorted Collection'],
 };
+
+export const tripDreamWorld2: Video = {
+  video: 'https://youtu.be/ahoVm9cDw0c?si=W0mnh8WBQ1sEzA3w',
+  title: 'trip to dreamworld pt. 2',
+  artist: '',
+  tags: ['Ambient Lounge']
+}
+

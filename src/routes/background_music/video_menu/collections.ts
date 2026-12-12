@@ -40,7 +40,8 @@ export const backgroundMusic: Video[] = [
   assorted.seaCreatureMusic,
   assorted.summerJams,
   assorted.bestBeforeOctober10th,
-  assorted.form
+  assorted.form,
+  assorted.tripDreamWorld2
 ];
 
 export const albums: Video[] = [
